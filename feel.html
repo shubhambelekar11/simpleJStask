@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div style="text-align: center;">
+        <h1> Feet to Inch Converter</h1>
+
+<button onclick="convertFeet()">Convert</button>
+
+        <h2 id="op">Result Here</h2>
+    </div>
+
+<script>
+function convertFeet() {
+    let feet = parseFloat(prompt("Enter Feet"));
+
+    let inches = feet * 12;
+
+    document.getElementById("op").innerHTML =
+        `${feet} ft = ${inches} inches`;
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div style="text-align: center;">
+    <h1> Simple Interest Calculator</h1>
+
+<button onclick="calculateSI()">Calculate SI</button>
+
+<h2 id="op">Result Here</h2>
+</div>
+
+<script>
+function calculateSI() {
+    let p = parseFloat(prompt("Enter Principal Amount"));
+    let r = parseFloat(prompt("Enter Rate (%)"));
+    let t = parseFloat(prompt("Enter Time (Years)"));
+
+    let si = (p * r * t) / 100;
+
+    document.getElementById("op").innerHTML =
+        "Simple Interest = ₹" + si;
+}
+</script>
+</body>
+</html>

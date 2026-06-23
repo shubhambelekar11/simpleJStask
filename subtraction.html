@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+        <div style="text-align: center;">
+        <h1>➖ Subtraction Calculator</h1>
+        <button onclick="getvalue()">Subtract</button>
+
+<h2 id="op">Result Here</h2>
+</div>
+<script>
+      function getvalue(){
+          let a = parseInt(prompt("Enter Number 1"));
+          let b = parseInt(prompt("Enter Number 2"));
+
+          let sub = a - b;
+
+          document.getElementById("op").innerHTML =
+         `${a} - ${b} = ${sub}`;
+     
+        }
+</script>
+</body>
+</html>

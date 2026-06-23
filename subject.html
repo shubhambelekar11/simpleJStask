@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div style="text-align: center;">
+    <h1>Student Result Calculator</h1>
+
+<button onclick="calculateResult()">Calculate</button>
+
+<h2 id="op">Result Here</h2>
+</div>
+
+<script>
+function calculateResult() {
+    let s1 = parseFloat(prompt("Enter Marks of Subject 1"));
+    let s2 = parseFloat(prompt("Enter Marks of Subject 2"));
+    let s3 = parseFloat(prompt("Enter Marks of Subject 3"));
+
+    let total = s1 + s2 + s3;
+    let percentage = (total / 300) * 100;
+
+    document.getElementById("op").innerHTML =
+        "Total = " + total +
+        "<br>Percentage = " + percentage.toFixed(2) + "%";
+}
+</script>
+</body>
+</html>

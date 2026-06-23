@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div style="text-align: center;">
+   <h1> Net Salary Calculator</h1>
+
+<button onclick="calculateSalary()">Calculate Net Salary</button>
+ 
+<h2 id="op">Result Here</h2>
+</div>  
+<script>
+function calculateSalary() {
+    let basic = parseFloat(prompt("Enter Basic Salary"));
+    let allowance = parseFloat(prompt("Enter Allowances"));
+    let deduction = parseFloat(prompt("Enter Deductions"));
+
+    let netSalary = basic + allowance - deduction;
+
+    document.getElementById("op").innerHTML =
+        "Net Salary = ₹" + netSalary;
+}
+</script> 
+</body>
+</html>
